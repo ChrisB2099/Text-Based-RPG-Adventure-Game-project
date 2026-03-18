@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Location
+comment1.params=description
+comment1.target=Location(java.lang.String)
+comment10.params=npc
+comment10.target=void\ setNPC(NPC)
+comment11.params=
+comment11.target=NPC\ getNPC()
+comment2.params=
+comment2.target=java.lang.String\ getDescription()
+comment3.params=direction\ location
+comment3.target=void\ setExit(java.lang.String,\ Location)
+comment4.params=direction
+comment4.target=Location\ getExit(java.lang.String)
+comment5.params=
+comment5.target=java.util.Set\ getExitDirections()
+comment6.params=item
+comment6.target=void\ addItem(Item)
+comment7.params=item
+comment7.target=void\ removeItem(Item)
+comment8.params=
+comment8.target=java.util.List\ getItems()
+comment9.params=name
+comment9.target=Item\ findItemByName(java.lang.String)
+numComments=12
